@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gradient in html</title>
+    <style>
+        #grad1 {
+            height: 400px;
+            background: linear-gradient(to top right, red, orange, yellow, green, blue, pink, purple)
+        }
+    </style>
+</head>
+
+<body>
+    <div id="grad1" style="text-align:center;margin:auto;color:red;font: size 40px;font-weight:bold">
+        Welcome to codingal
+    </div>
+</body>
+
+</html>
